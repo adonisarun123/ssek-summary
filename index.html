@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SSEK Talking Points - Quick Reference Guide</title>
+    <title>SSEK - Quick Reference Guide</title>
     <style>
         * {
             margin: 0;
@@ -13,16 +13,18 @@
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
-            line-height: 1.6;
+            line-height: 1.7;
             color: #2c3e50;
             background: #f5f7fa;
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
 
         .header {
             background: linear-gradient(135deg, #2E5C3F 0%, #4A7C59 100%);
             color: white;
-            padding: 1.5rem 1rem;
+            padding: 0.75rem 1rem;
             text-align: center;
             box-shadow: 0 2px 8px rgba(0,0,0,0.15);
             position: sticky;
@@ -31,23 +33,25 @@
         }
 
         .logo {
-            max-width: 120px;
+            max-width: 100px;
             height: auto;
             background: white;
-            padding: 0.5rem;
+            padding: 0.4rem;
             border-radius: 8px;
-            margin-bottom: 0.75rem;
+            margin-bottom: 0.5rem;
         }
 
         .header h1 {
-            font-size: 1.5rem;
+            font-size: 1.3rem;
             margin-bottom: 0.25rem;
             font-weight: 700;
+            line-height: 1.2;
         }
 
         .header p {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             opacity: 0.95;
+            line-height: 1.2;
         }
 
         .container {
@@ -240,6 +244,11 @@
             font-style: italic;
             font-size: 1.05rem;
         }
+        
+        .closing-statement strong {
+            color: white;
+            font-weight: 700;
+        }
 
         .nav-quicklinks {
             background: white;
@@ -287,16 +296,24 @@
         }
 
         @media (max-width: 768px) {
+            .header {
+                padding: 0.6rem 0.75rem;
+            }
+
             .header h1 {
-                font-size: 1.2rem;
+                font-size: 1.1rem;
+                line-height: 1.2;
             }
 
             .header p {
-                font-size: 0.85rem;
+                font-size: 0.75rem;
+                line-height: 1.2;
             }
 
             .logo {
-                max-width: 100px;
+                max-width: 85px;
+                padding: 0.35rem;
+                margin-bottom: 0.4rem;
             }
 
             .container {
@@ -341,13 +358,65 @@
             }
         }
 
-        @media (max-width: 480px) {
+        /* iPad specific optimization */
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .header {
+                padding: 0.85rem 1rem;
+            }
+
             .header h1 {
-                font-size: 1rem;
+                font-size: 1.25rem;
+            }
+
+            .header p {
+                font-size: 0.9rem;
             }
 
             .logo {
-                max-width: 80px;
+                max-width: 95px;
+            }
+
+            .container {
+                padding: 1.5rem 1.25rem;
+            }
+
+            .section {
+                padding: 1.75rem 1.5rem;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+
+            .subsection-title {
+                font-size: 1.25rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .pillars-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: 0.5rem 0.5rem;
+            }
+
+            .header h1 {
+                font-size: 0.95rem;
+            }
+
+            .header p {
+                font-size: 0.7rem;
+            }
+
+            .logo {
+                max-width: 70px;
+                padding: 0.3rem;
             }
 
             .section-title {
@@ -361,6 +430,14 @@
             .key-phrase {
                 font-size: 0.85rem;
                 padding: 0.3rem 0.6rem;
+            }
+            
+            .tagline-box .tagline {
+                font-size: 1rem;
+            }
+            
+            .tagline-box .philosophy {
+                font-size: 0.9rem;
             }
         }
 
@@ -386,7 +463,7 @@
              alt="SSEK Logo" 
              class="logo"
              onerror="this.style.display='none'">
-        <h1>SSEK Talking Points</h1>
+        <h1>SSEK Points</h1>
         <p>Quick Reference Guide for Conversations</p>
     </header>
 
@@ -408,7 +485,7 @@
 
         <!-- Tagline & Philosophy -->
         <div class="tagline-box">
-            <div class="tagline">"Colliding in the Wilderness"</div>
+            <div class="tagline">"Coliving with the Wilderness"</div>
             <div class="philosophy">Luxury = Local</div>
         </div>
 
@@ -454,7 +531,7 @@
                         <span class="stat-label">Sourcing Radius</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number">0</span>
+                        <span class="stat-number">&lt;10</span>
                         <span class="stat-label">Trees Cut</span>
                     </div>
                     <div class="stat-item">
@@ -486,6 +563,11 @@
             </div>
 
             <div class="highlight-box">
+                <strong>🏆 International AEN Award (Latest)</strong><br>
+                Asian Eco-Tourism Network Recognition
+            </div>
+
+            <div class="highlight-box">
                 <strong>🏆 John Wakefield Memorial Award 2024</strong> by TOFTigers<br>
                 Most Inspirational Eco Lodge of the Year
             </div>
@@ -498,7 +580,8 @@
             <div class="quick-ref">
                 <strong>Academic Validation:</strong>
                 <ul>
-                    <li>IIM Sirmaur students conducted comprehensive research</li>
+                    <li>TEERI (The Energy and Environment Research Institute) published comprehensive research</li>
+                    <li>IIM Sirmaur students conducted detailed studies</li>
                     <li>Findings published in international journals</li>
                     <li>Recognized case study in sustainable tourism</li>
                 </ul>
@@ -520,7 +603,7 @@
             <div class="highlight-box">
                 <strong>Sustainable Construction Highlights:</strong>
                 <ul>
-                    <li><strong>NOT A SINGLE TREE</strong> was cut during construction</li>
+                    <li><strong>LESS THAN 10 TREES CUT</strong> during construction</li>
                     <li>Buildings designed around existing flora</li>
                     <li>All furniture from refurbished/reclaimed wood</li>
                     <li>Natural light in all bathrooms</li>
@@ -719,6 +802,26 @@
                 <li>Traditional healing modalities</li>
                 <li>Small group sizes for transformation</li>
             </ul>
+
+            <div class="subsection-title">Researchers & Sustainability Practitioners</div>
+            <ul>
+                <li>Living laboratory for sustainable tourism practices</li>
+                <li>Quantified data and measurable outcomes</li>
+                <li>Academic research opportunities</li>
+                <li>Case study in community-centered conservation</li>
+                <li>Real-world application of sustainability principles</li>
+                <li>Educational hub for best practices</li>
+            </ul>
+
+            <div class="subsection-title">Families</div>
+            <ul>
+                <li>Kid-friendly property with nature connection</li>
+                <li>Mud grounds for tactile experiences</li>
+                <li>Educational wildlife encounters</li>
+                <li>Cultural immersion opportunities</li>
+                <li>Safe, accessible environment</li>
+                <li>Multi-generational appeal</li>
+            </ul>
         </section>
 
         <!-- USPs -->
@@ -780,15 +883,16 @@
 
             <div class="subsection-title">Key Phrases to Use</div>
             <div style="margin-top: 1rem;">
-                <span class="key-phrase">"Colliding in the Wilderness"</span>
+                <span class="key-phrase">"Colliding with the Wilderness"</span>
                 <span class="key-phrase">"Luxury Equals Local"</span>
-                <span class="key-phrase">"Not a single tree was cut"</span>
+                <span class="key-phrase">"Less than 10 trees cut"</span>
                 <span class="key-phrase">"Conservation through tourism"</span>
-                <span class="key-phrase">"Academic validation from IIM Sirmaur"</span>
+                <span class="key-phrase">"Academic validation from TEERI"</span>
                 <span class="key-phrase">"All 17 UN SDGs aligned"</span>
                 <span class="key-phrase">"From 300 to 8,000 trees"</span>
                 <span class="key-phrase">"50+ women entrepreneurs supported"</span>
                 <span class="key-phrase">"Zero air conditioning by design"</span>
+                <span class="key-phrase">"International AEN Award winner"</span>
                 <span class="key-phrase">"Global exemplar in sustainable tourism"</span>
             </div>
 
@@ -801,7 +905,7 @@
 
             <div class="closing-statement">
                 <strong>Business-Focused:</strong><br>
-                "This isn't just a property, it's a working case study that IIM students publish papers about. That's the level of operational excellence we're talking about."
+                "This isn't just a property, it's a working case study that TEERI and IIM students publish papers about. That's the level of operational excellence we're talking about."
             </div>
 
             <div class="closing-statement">
@@ -849,7 +953,7 @@
                     <span class="stat-label">Awards</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">0</span>
+                    <span class="stat-number">&lt;10</span>
                     <span class="stat-label">Trees Cut</span>
                 </div>
                 <div class="stat-item">
@@ -883,7 +987,7 @@
         <p><strong>Surwahi Social Ecoestate, Kanha</strong></p>
         <p>Surwahi Village, Madhya Pradesh, Central India</p>
         <p>3 hours from Jabalpur | 5 hours from Nagpur</p>
-        <p style="margin-top: 1rem; font-style: italic;">"Colliding in the Wilderness"</p>
+        <p style="margin-top: 1rem; font-style: italic;">"Colliding with the Wilderness"</p>
     </footer>
 </body>
 </html>

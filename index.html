@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSEK Talking Points - Quick Reference Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f5f7fa;
+            overflow-x: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2E5C3F 0%, #4A7C59 100%);
+            color: white;
+            padding: 1.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            max-width: 120px;
+            height: auto;
+            background: white;
+            padding: 0.5rem;
+            border-radius: 8px;
+            margin-bottom: 0.75rem;
+        }
+
+        .header h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0.25rem;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .tagline-box {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-left: 5px solid #2E5C3F;
+        }
+
+        .tagline-box .tagline {
+            font-size: 1.3rem;
+            color: #2E5C3F;
+            font-weight: 600;
+            font-style: italic;
+        }
+
+        .tagline-box .philosophy {
+            font-size: 1rem;
+            color: #4A7C59;
+            margin-top: 0.5rem;
+        }
+
+        .section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .section-title {
+            color: #2E5C3F;
+            font-size: 1.8rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 3px solid #4A7C59;
+            font-weight: 700;
+        }
+
+        .subsection-title {
+            color: #4A7C59;
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .subheading {
+            color: #2E5C3F;
+            font-size: 1.1rem;
+            margin-top: 1.25rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        strong {
+            color: #2E5C3F;
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background: #e8f5e9;
+            padding: 1.25rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border-left: 4px solid #2E5C3F;
+        }
+
+        .stats-box {
+            background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+            padding: 1.25rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border-left: 4px solid #ff9800;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1rem;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2E5C3F;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.25rem;
+        }
+
+        .quick-ref {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 1.25rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border-left: 4px solid #2196f3;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .pillar-card {
+            background: white;
+            padding: 1.25rem;
+            border-radius: 8px;
+            border-top: 4px solid #2E5C3F;
+        }
+
+        .pillar-card h4 {
+            color: #2E5C3F;
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+
+        .pillar-card ul {
+            margin-left: 1.25rem;
+        }
+
+        .pillar-card li {
+            font-size: 0.95rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .conversation-starter {
+            background: #f3e5f5;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 0.75rem 0;
+            border-left: 4px solid #9c27b0;
+            font-style: italic;
+        }
+
+        .conversation-starter strong {
+            color: #9c27b0;
+        }
+
+        .key-phrase {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2E5C3F;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            margin: 0.25rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .closing-statement {
+            background: linear-gradient(135deg, #2E5C3F 0%, #4A7C59 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            font-style: italic;
+            font-size: 1.05rem;
+        }
+
+        .nav-quicklinks {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .nav-quicklinks h3 {
+            color: #2E5C3F;
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .nav-quicklinks a {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2E5C3F;
+            padding: 0.5rem 1rem;
+            margin: 0.25rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .nav-quicklinks a:hover {
+            background: #2E5C3F;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            background: #2E5C3F;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer p {
+            margin: 0.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.2rem;
+            }
+
+            .header p {
+                font-size: 0.85rem;
+            }
+
+            .logo {
+                max-width: 100px;
+            }
+
+            .container {
+                padding: 1rem 0.75rem;
+            }
+
+            .section {
+                padding: 1.5rem 1rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .subsection-title {
+                font-size: 1.15rem;
+            }
+
+            .tagline-box .tagline {
+                font-size: 1.1rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stat-number {
+                font-size: 1.5rem;
+            }
+
+            .pillars-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-quicklinks {
+                padding: 0.75rem;
+            }
+
+            .nav-quicklinks a {
+                font-size: 0.85rem;
+                padding: 0.4rem 0.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1rem;
+            }
+
+            .logo {
+                max-width: 80px;
+            }
+
+            .section-title {
+                font-size: 1.3rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .key-phrase {
+                font-size: 0.85rem;
+                padding: 0.3rem 0.6rem;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .section {
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+
+            .header {
+                position: relative;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="https://uploads-ssl.webflow.com/65563049e748f564126ac17f/656ea8ee56848cc00c3a4635_800cad97a29c7da37f65693483c871c8_256_37a6259cc0c1dae299a7866489dff0bd.png" 
+             alt="SSEK Logo" 
+             class="logo"
+             onerror="this.style.display='none'">
+        <h1>SSEK Talking Points</h1>
+        <p>Quick Reference Guide for Conversations</p>
+    </header>
+
+    <div class="container">
+        <!-- Quick Navigation -->
+        <div class="nav-quicklinks">
+            <h3>Quick Jump To:</h3>
+            <a href="#basics">The Basics</a>
+            <a href="#numbers">Key Numbers</a>
+            <a href="#awards">Awards</a>
+            <a href="#architecture">Architecture</a>
+            <a href="#pillars">Five Pillars</a>
+            <a href="#sustainability">Sustainability</a>
+            <a href="#community">Community</a>
+            <a href="#audiences">Target Audiences</a>
+            <a href="#usp">USPs</a>
+            <a href="#conversation">Conversation Tips</a>
+        </div>
+
+        <!-- Tagline & Philosophy -->
+        <div class="tagline-box">
+            <div class="tagline">"Colliding in the Wilderness"</div>
+            <div class="philosophy">Luxury = Local</div>
+        </div>
+
+        <!-- The Basics -->
+        <section id="basics" class="section">
+            <h2 class="section-title">The Basics</h2>
+            
+            <div class="subsection-title">Location & Access</div>
+            <ul>
+                <li><strong>Location:</strong> Surwahi Village, Madhya Pradesh, Central India</li>
+                <li><strong>Access:</strong> 3 hours from Jabalpur, 5 hours from Nagpur</li>
+                <li><strong>Proximity:</strong> Adjacent to Kanha National Park (one of India's top 10 tiger reserves)</li>
+                <li><strong>Property:</strong> 10 acres with 10,000 sq ft of construction</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Core Philosophy: Luxury = Local</strong>
+                <ul>
+                    <li>Everything sourced within 50 km radius</li>
+                    <li>No imported materials or products</li>
+                    <li>Local artisans, local food, local wisdom</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- The Numbers -->
+        <section id="numbers" class="section">
+            <h2 class="section-title">The Impressive Numbers</h2>
+            
+            <div class="stats-box">
+                <strong>Environmental Impact - Quantified Results:</strong>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">300→8,000</span>
+                        <span class="stat-label">Trees (10 years)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">80+</span>
+                        <span class="stat-label">Bird Species</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50 km</span>
+                        <span class="stat-label">Sourcing Radius</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">0</span>
+                        <span class="stat-label">Trees Cut</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">0</span>
+                        <span class="stat-label">Air Conditioning</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Local Employment</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection-title">Biodiversity</div>
+            <ul>
+                <li>Sambar deer, barking deer, chital regularly on grounds</li>
+                <li>Butterflies, native snakes, diverse insects</li>
+                <li>Located near 2,000 sq km of protected wilderness</li>
+                <li>940 sq km core tiger reserve area</li>
+            </ul>
+        </section>
+
+        <!-- Awards -->
+        <section id="awards" class="section">
+            <h2 class="section-title">Awards & Recognition</h2>
+            
+            <div class="stats-box">
+                <strong>13+ Total Awards for Sustainability & Excellence</strong>
+            </div>
+
+            <div class="highlight-box">
+                <strong>🏆 John Wakefield Memorial Award 2024</strong> by TOFTigers<br>
+                Most Inspirational Eco Lodge of the Year
+            </div>
+
+            <div class="highlight-box">
+                <strong>🏆 Gold Category Eco-Friendly Homestay Certification</strong><br>
+                Madhya Pradesh Tourism Board
+            </div>
+
+            <div class="quick-ref">
+                <strong>Academic Validation:</strong>
+                <ul>
+                    <li>IIM Sirmaur students conducted comprehensive research</li>
+                    <li>Findings published in international journals</li>
+                    <li>Recognized case study in sustainable tourism</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Architecture -->
+        <section id="architecture" class="section">
+            <h2 class="section-title">Unique Architecture & Design</h2>
+            
+            <div class="subsection-title">Zero Air Conditioning Achievement</div>
+            <ul>
+                <li>Earthen construction mixed with straw = natural insulation</li>
+                <li>Traditional tile roofing + cross-ventilation = passive cooling</li>
+                <li>Comfortable in Central India's heat without mechanical cooling</li>
+                <li>A few coolers available for tropical climate guests</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Sustainable Construction Highlights:</strong>
+                <ul>
+                    <li><strong>NOT A SINGLE TREE</strong> was cut during construction</li>
+                    <li>Buildings designed around existing flora</li>
+                    <li>All furniture from refurbished/reclaimed wood</li>
+                    <li>Natural light in all bathrooms</li>
+                    <li>Living, breathing building design</li>
+                </ul>
+            </div>
+
+            <div class="subsection-title">Accommodations</div>
+            <ul>
+                <li><strong>4 exclusive rooms:</strong> Maikal, Jholar, Kariba (+ 1 more)</li>
+                <li>Named after villages that once existed in the jungle</li>
+                <li>Intimate scale for personalized experiences</li>
+            </ul>
+        </section>
+
+        <!-- Five Pillars -->
+        <section id="pillars" class="section">
+            <h2 class="section-title">Five Pillars of Tourism</h2>
+            
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <h4>1. Wildlife Tourism</h4>
+                    <ul>
+                        <li>Kanha National Park safaris (morning & evening)</li>
+                        <li>4 gates: Mukki, Kisli, Kanha, Sari</li>
+                        <li>Day and night safaris</li>
+                        <li>Tigers, leopards, black buck</li>
+                        <li>Buffer area wildlife on property</li>
+                    </ul>
+                </div>
+
+                <div class="pillar-card">
+                    <h4>2. Rural Tourism</h4>
+                    <ul>
+                        <li>10 handpicked local households</li>
+                        <li>Authentic village life experiences</li>
+                        <li>Traditional meals & festivals</li>
+                        <li>Gond art & pottery</li>
+                        <li>Local musicians & tribal traditions</li>
+                    </ul>
+                </div>
+
+                <div class="pillar-card">
+                    <h4>3. Agri Tourism</h4>
+                    <ul>
+                        <li>Paddy field visits</li>
+                        <li>Traditional cultivation techniques</li>
+                        <li>Oil extraction demonstrations</li>
+                        <li>Local crop education from farmers</li>
+                        <li>Farm-to-table daily experience</li>
+                    </ul>
+                </div>
+
+                <div class="pillar-card">
+                    <h4>4. Wellness Tourism</h4>
+                    <ul>
+                        <li>Yoga & meditation in nature</li>
+                        <li>Organic, locally-sourced meals</li>
+                        <li>Customizable dietary menus</li>
+                        <li>Traditional masseurs & herbs</li>
+                        <li>Forest bathing experiences</li>
+                    </ul>
+                </div>
+
+                <div class="pillar-card">
+                    <h4>5. Nature & Astro Tourism</h4>
+                    <ul>
+                        <li>Minimal light pollution stargazing</li>
+                        <li>Day & night nature walks</li>
+                        <li>80+ bird species watching</li>
+                        <li>Flora treasure hunts</li>
+                        <li>Sunset by the river</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sustainability -->
+        <section id="sustainability" class="section">
+            <h2 class="section-title">Comprehensive Sustainability</h2>
+            
+            <div class="subsection-title">Water Conservation</div>
+            <ul>
+                <li>Rainwater harvesting (kitchen + multiple points)</li>
+                <li>Water channels and ponds for groundwater recharge</li>
+                <li>Earthen swimming pool fed by harvested water</li>
+                <li>Ground water levels better than surrounding areas</li>
+                <li>Prevents soil erosion</li>
+            </ul>
+
+            <div class="subsection-title">Energy</div>
+            <ul>
+                <li>Solar energy powers entire property</li>
+                <li>Passive cooling eliminates AC need</li>
+                <li>Natural ventilation throughout</li>
+            </ul>
+
+            <div class="subsection-title">Waste Management</div>
+            <ul>
+                <li>Biodigester system with filtration tanks</li>
+                <li>100% biodegradable sanitation</li>
+                <li>Transevaporation systems</li>
+                <li>Strict no-plastic policy (paper alternatives)</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Hyper-Local Sourcing Model:</strong>
+                <ul>
+                    <li>100% of products from within 50 km</li>
+                    <li>Supports local economy</li>
+                    <li>Reduces carbon footprint massively</li>
+                    <li>Local artisans, food, materials</li>
+                </ul>
+            </div>
+
+            <div class="quick-ref">
+                <strong>Transparency & Accountability:</strong>
+                <ul>
+                    <li>Public carbon footprint reports</li>
+                    <li>Regular tree census</li>
+                    <li>Welcomes academic researchers</li>
+                    <li><strong>All 17 UN Sustainable Development Goals aligned</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Community Impact -->
+        <section id="community" class="section">
+            <h2 class="section-title">Community Impact</h2>
+            
+            <div class="subsection-title">Local Employment</div>
+            <ul>
+                <li><strong>ALL staff</strong> from Surwahi Village and surrounding areas</li>
+                <li>No one has to leave their village for work</li>
+                <li>Walk to work from home</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Deetya Jagriti Samuha - Women's Empowerment:</strong>
+                <ul>
+                    <li>50+ local women entrepreneurs collective</li>
+                    <li>Handcrafted products sold to markets</li>
+                    <li>Small-scale funding provided</li>
+                    <li>Market access support</li>
+                </ul>
+            </div>
+
+            <div class="subsection-title">Education & Development</div>
+            <ul>
+                <li>Sponsors local schools with supplies</li>
+                <li>Guests visit and often contribute to projects</li>
+                <li>Standard practice, not one-off charity</li>
+                <li>Teaches sustainable construction to local communities</li>
+                <li>Hosts tourism/hospitality interns</li>
+                <li>Educational hub for ecotourism practices</li>
+            </ul>
+        </section>
+
+        <!-- Target Audiences -->
+        <section id="audiences" class="section">
+            <h2 class="section-title">Target Audiences</h2>
+            
+            <div class="subsection-title">Corporate Retreats</div>
+            <ul>
+                <li>Leadership teams (intimate groups)</li>
+                <li>Strategic thinking space</li>
+                <li>Team building through purpose</li>
+                <li>Wellness that drives performance</li>
+                <li>Cultural intelligence development</li>
+                <li>Sustainability lessons for business</li>
+            </ul>
+
+            <div class="subsection-title">Luxury Travelers</div>
+            <ul>
+                <li>Discerning clients seeking authenticity</li>
+                <li>Tired of standardized five-star experiences</li>
+                <li>Want meaningful travel with positive impact</li>
+                <li>Appreciate genuine rarity over mass luxury</li>
+                <li>Environmental values + comfort</li>
+            </ul>
+
+            <div class="subsection-title">Eco-Tourism Operators</div>
+            <ul>
+                <li>Need verified sustainable properties</li>
+                <li>Academic validation important</li>
+                <li>Quantified environmental data</li>
+                <li>Comprehensive sustainability integration</li>
+                <li>Educational programming for guests</li>
+            </ul>
+
+            <div class="subsection-title">Wellness Retreat Organizers</div>
+            <ul>
+                <li>Nature-based healing environments</li>
+                <li>Authentic rather than manufactured tranquility</li>
+                <li>Organic nutrition support</li>
+                <li>Traditional healing modalities</li>
+                <li>Small group sizes for transformation</li>
+            </ul>
+        </section>
+
+        <!-- USPs -->
+        <section id="usp" class="section">
+            <h2 class="section-title">Unique Selling Points</h2>
+            
+            <div class="highlight-box">
+                <strong>What Sets SSEK Apart:</strong>
+                <ol style="margin-left: 1.5rem; margin-top: 0.75rem;">
+                    <li><strong>Measurable Impact:</strong> Not just claims, but quantified results (300 → 8,000 trees)</li>
+                    <li><strong>Academic Validation:</strong> IIM research, published internationally</li>
+                    <li><strong>True Integration:</strong> Sustainability isn't added on, it's foundational</li>
+                    <li><strong>Community Centeredness:</strong> Local employment, women's empowerment, school support</li>
+                    <li><strong>No Compromise Luxury:</strong> Proves sustainability enhances guest experience</li>
+                    <li><strong>Accessibility:</strong> Fully accessible for mobility challenges & seniors</li>
+                    <li><strong>Safety:</strong> 24/7 CCTV, trained wildlife staff, comprehensive fencing</li>
+                    <li><strong>Authenticity:</strong> Not tourism theater, real village life, real conservation</li>
+                    <li><strong>Multi-dimensional:</strong> 5 tourism pillars = varied experiences</li>
+                    <li><strong>Transparency:</strong> Public reporting, welcomes scrutiny</li>
+                </ol>
+            </div>
+
+            <div class="quick-ref">
+                <strong>Ideal Stay Duration:</strong> 4-5 days minimum recommended
+                <ul>
+                    <li>Allows full immersion across all five tourism pillars</li>
+                    <li>Time for nervous system to reset</li>
+                    <li>Proper engagement with local community</li>
+                    <li>Wildlife safari timing optimization</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Conversation Tips -->
+        <section id="conversation" class="section">
+            <h2 class="section-title">Conversation Starters & Key Phrases</h2>
+            
+            <div class="subsection-title">Conversation Starters by Audience</div>
+            
+            <div class="conversation-starter">
+                <strong>For Corporate Clients:</strong><br>
+                "Imagine a retreat where your team's breakthrough thinking emerges from tiger safari metaphors about leadership..."
+            </div>
+
+            <div class="conversation-starter">
+                <strong>For Luxury Travelers:</strong><br>
+                "True luxury isn't what's imported—it's experiencing something that can't be replicated anywhere else on Earth..."
+            </div>
+
+            <div class="conversation-starter">
+                <strong>For Eco-Tourism:</strong><br>
+                "We have quantified proof: 300 trees to 8,000 trees in 10 years. That's not greenwashing, that's measurable impact..."
+            </div>
+
+            <div class="conversation-starter">
+                <strong>For Wellness:</strong><br>
+                "What if healing didn't require more intervention, but simply removing the barriers we've built against nature..."
+            </div>
+
+            <div class="subsection-title">Key Phrases to Use</div>
+            <div style="margin-top: 1rem;">
+                <span class="key-phrase">"Colliding in the Wilderness"</span>
+                <span class="key-phrase">"Luxury Equals Local"</span>
+                <span class="key-phrase">"Not a single tree was cut"</span>
+                <span class="key-phrase">"Conservation through tourism"</span>
+                <span class="key-phrase">"Academic validation from IIM Sirmaur"</span>
+                <span class="key-phrase">"All 17 UN SDGs aligned"</span>
+                <span class="key-phrase">"From 300 to 8,000 trees"</span>
+                <span class="key-phrase">"50+ women entrepreneurs supported"</span>
+                <span class="key-phrase">"Zero air conditioning by design"</span>
+                <span class="key-phrase">"Global exemplar in sustainable tourism"</span>
+            </div>
+
+            <div class="subsection-title">Closing Statements</div>
+            
+            <div class="closing-statement">
+                <strong>Impact-Focused:</strong><br>
+                "SSEK proves that the future of tourism isn't about choosing between guest experience and environmental responsibility—it's about recognizing they're the same thing."
+            </div>
+
+            <div class="closing-statement">
+                <strong>Business-Focused:</strong><br>
+                "This isn't just a property, it's a working case study that IIM students publish papers about. That's the level of operational excellence we're talking about."
+            </div>
+
+            <div class="closing-statement">
+                <strong>Experience-Focused:</strong><br>
+                "You don't just visit SSEK—you collide with wilderness, authenticity, and purpose in ways that remind you why meaningful experiences matter."
+            </div>
+
+            <div class="closing-statement">
+                <strong>Values-Focused:</strong><br>
+                "Every staff member walks to work from their village. Every product comes from within 50 kilometers. Every decision passes through conservation principles. That's integrity, not marketing."
+            </div>
+        </section>
+
+        <!-- Quick Stats -->
+        <section class="section">
+            <h2 class="section-title">Quick Stats Recap</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">Acres | 10,000 sq ft</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Rooms (intimate scale)</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">8,000</span>
+                    <span class="stat-label">Trees (from 300)</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">80+</span>
+                    <span class="stat-label">Bird Species</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50 km</span>
+                    <span class="stat-label">Sourcing Radius</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Women Entrepreneurs</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">13+</span>
+                    <span class="stat-label">Awards</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">Trees Cut</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">Air Conditioning</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Local Employment</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4-5</span>
+                    <span class="stat-label">Days Ideal Stay</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">17/17</span>
+                    <span class="stat-label">UN SDGs Aligned</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Remember -->
+        <section class="section">
+            <div class="closing-statement">
+                <strong>Remember:</strong> SSEK is not just sustainable tourism—it's proof that exceptional guest experiences and environmental stewardship are natural partners, not competing priorities.
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p><strong>Surwahi Social Ecoestate, Kanha</strong></p>
+        <p>Surwahi Village, Madhya Pradesh, Central India</p>
+        <p>3 hours from Jabalpur | 5 hours from Nagpur</p>
+        <p style="margin-top: 1rem; font-style: italic;">"Colliding in the Wilderness"</p>
+    </footer>
+</body>
+</html>
